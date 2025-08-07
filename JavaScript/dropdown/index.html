@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div >
+        <h1>Department</h1>
+    </div>
+    <div >
+        <select id="branch">
+            <option  value="sel">select</option>
+        </select>
+    </div>
+</body>
+
+<script>
+    arr = ['ECE','IT','CS','MECH']
+
+    arr.forEach(element => {
+        let opt =  document.createElement("option");
+        opt.textContent = element
+        opt.value = element
+        document.getElementById('branch').appendChild(opt)
+
+        
+    });
+
+</script>
+</html>

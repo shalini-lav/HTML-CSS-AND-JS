@@ -1,0 +1,30 @@
+*{
+    background-color: bisque;
+    font-family: fantasy;
+}
+
+#heading{
+    text-align:left;
+    margin-bottom: 0;
+    font-size: 2em;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-left: 15px;
+    color:crimson;
+}
+
+#color{
+    text-align: right;
+    
+}
+
+#btn{
+    padding:20px;
+    font-size: 1em;
+    color: black;
+    background-color: chocolate;
+    align-items: center;
+    border-radius: 1px solid black;
+
+}
+

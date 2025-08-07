@@ -1,0 +1,84 @@
+body{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+    background-color: #FFEDFA;
+    
+}
+
+
+#btn{
+    margin-top: 50px;
+    padding: 10px;
+    border-radius: 25px;
+    width: 80px;
+    cursor: pointer;
+    background-color: #FFE8CD;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#container{
+    padding:50px;
+    border: 2px solid red;
+}
+
+#form {
+  width: 300px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+
+.box {
+  margin-bottom: 20px;
+  text-align: left;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.inp {
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  font-size: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.inp:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+
+.box.error input {
+  border-color: rgb(206, 67, 67);
+}
+
+.box .error {
+  color: rgb(242, 18, 18);
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.box.success input{
+    border-color: #0cc477;
+}
+
+
+
+#head{
+    color: #BE5985;
+    text-decoration: wavy;
+    font-family: cursive;
+}

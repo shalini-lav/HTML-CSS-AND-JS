@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator</title>
+</head>
+<body>
+
+    <input id="num1" placeholder="num1"><br>
+    <input id="num2" placeholder="num2"><br><br>
+
+    <button onclick="add()"> +</button>
+    <button onclick="sub()"> -</button>
+    <button onclick="div()"> /</button>
+    <button onclick="mul()"> *</button>
+
+    <p id="res">ans</p>
+
+
+    
+</body>
+
+<script>
+
+    
+    let c =  document.getElementById("res")
+
+  
+    function getvalue(){
+        let a =Number (document.getElementById("num1").value);
+        let b = Number( document.getElementById("num2").value);
+        return [a,b];
+
+    }
+    
+    const add = () => {
+       let[a,b] = getvalue();
+    //    c.innerHTML =  a+b;
+        console.log (a+b);
+    }
+   
+    const sub = () => {
+       let[a,b] = getvalue();
+       c.innerHTML =  a-b;
+    }
+
+    const mul = () => {
+       let[a,b] = getvalue();
+       c.innerHTML =  a*b;
+    }
+
+    const div= () => {
+       let[a,b] = getvalue();
+       c.innerHTML =  a/b;
+    }
+  
+</script>
+</html>

@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+*{
+  font-family: 'Pacifico';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  
+}
+
+.bdy{
+    align-items: center;
+}
+
+#head{
+    padding: 5%;
+}
+
+#inp{
+    align-items: normal;
+    margin: auto;
+}
+

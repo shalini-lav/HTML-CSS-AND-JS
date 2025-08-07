@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+body{
+     font-family: 'Pacifico', cursive;
+    background-color: #F1E7E7;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+#wrapper div,
+#wrapper h1{
+    display:flex;
+    justify-content: center;
+
+}
+
+h1{
+    color:#FFC6C6;
+    letter-spacing: 2px;
+}
+
+input{
+    margin-top: 30px;
+    border-radius: 5px;
+    padding:5px;
+    height: 4em;
+    width:250px;
+    border: 2px solid black;
+}
+
+input:active{
+    border:none;
+}
+
+#wrapper{
+    height:400px;
+    width:400px;
+    margin: 200px auto;
+    border-radius: 20px;
+    background-color: #F8F8E1;
+}
+
+button{
+    margin-top: 20px;
+    color:white;
+    background-color:#A53860;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover{
+    background-color:  #ff69b4;;
+}
+
+
+#result{
+    color: #8ACCD5;
+    padding: auto;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    font-size: 25px;
+    font-weight: bold;
+    
+}

@@ -1,0 +1,28 @@
+<input id="num1">
+<br>
+<input id="num2">
+<br>
+<button onclick="add()"> Add</button>
+<br>
+<p id = "res">res</p>
+
+<script>
+    function add(){
+       var a = document.getElementById("num1");
+       var b = document.getElementById("num2");
+
+       var c = document.getElementById("res");
+
+       var val1 = a.value;
+       var val2 = b.value;
+
+       var num1 = Number(val1);
+       var num2 = Number(val2);
+
+       var pp = num1+num2;
+
+       c.textContent= pp;
+
+
+    }
+</script>

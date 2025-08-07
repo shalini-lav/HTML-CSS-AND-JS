@@ -1,0 +1,34 @@
+<h1>Guess the Number</h1>
+<br>
+
+<input id="num">
+<br>
+<button onclick="butt()">Check</button>
+
+<br>
+<p id="res"></p>
+
+<script>
+    var a= document.getElementById("num");
+    var b = Math.random();
+
+    var c = b*10;
+
+    var ans = Math.floor(c);
+    
+    
+    var t = document.getElementById("res");
+
+    function butt(){
+        var num1 = a.value;
+        if(num1 == ans){
+        t.textContent = "Yes you are right";
+        }
+        else{
+        t.textContent = "nope try again";
+        }
+
+    }
+    
+    
+</script>

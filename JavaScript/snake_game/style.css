@@ -1,0 +1,21 @@
+*{
+    text-align: center;
+    padding: 0;
+    margin: 0;
+}
+
+#head{
+    color: rgb(211, 12, 129);
+    padding: 25px;
+
+}
+
+#msg{
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+#gameBoard{
+    margin-top: 20px;
+    border: 5px solid rgb(37, 173, 180);
+}

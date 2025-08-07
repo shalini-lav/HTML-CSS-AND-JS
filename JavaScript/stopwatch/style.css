@@ -1,0 +1,48 @@
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center ;
+    background: #a61652;
+    background: radial-gradient(circle, rgba(166, 22, 82, 1) 60%, rgba(148, 187, 233, 1) 100%);
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#wrapper{
+    text-align: center;
+    color: aqua;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 50px;
+}
+
+#container{
+   
+    padding: 25px;
+    border: 5px solid whitesmoke;
+    height:fit-content;
+    width:fit-content;
+    margin-bottom: 20px;
+
+}
+
+.btn{
+    
+    border-radius: 10px;
+    width:60px;
+    height:10vh;
+    padding: 10px;
+    background-color: azure;
+    color: #a61652;
+    cursor: pointer;    
+}
+
+#box {
+    display: flex;
+    gap: 15px;
+}
